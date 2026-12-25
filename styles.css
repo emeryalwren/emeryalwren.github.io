@@ -127,7 +127,7 @@ h3 { margin-bottom: 10px; font-size: 1.45rem; }
   background: #fffdf7;
   box-shadow: 0 12px 30px rgba(74, 48, 25, .08);
 }
-.book-card:nth-child(4), .book-card:nth-child(5) { grid-column: span 6; }
+.book-card:nth-child(-n+2), .book-card:nth-child(n+6) { grid-column: span 6; }
 .book-card img { width: 100%; aspect-ratio: 1; object-fit: cover; border-bottom: 1px solid var(--line); }
 .book-copy { display: flex; flex-direction: column; padding: 24px; }
 .book-copy p { margin: 0 0 22px; color: #685a4d; }
